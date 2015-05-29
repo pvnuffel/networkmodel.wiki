@@ -1,4 +1,4 @@
-## How to run the code
+## How to run the code?
 
 Execute the code in `\main` with
  ```
@@ -8,6 +8,7 @@ Here < input are the x inputparameters.
 They can be stored in a txt-file ``input``.
 
 
+## Which packages do I need to install?
 
 ### Armadillo
 
