@@ -1,5 +1,13 @@
+## How to run the code
 
-## Packages you need to install
+Execute the code in `\main` with
+ ```
+.\run  < input
+```
+Here < input are the x inputparameters.
+They can be stored in a txt-file ``input``.
+
+
 
 ### Armadillo
 
