@@ -1,6 +1,6 @@
-# How to run the code?
+# How to run the programm?
 
-Execute the code in `\main` with 
+Execute the progrmm in `\main` with 
  ```
 .\run  
 ```
