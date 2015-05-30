@@ -1,14 +1,32 @@
-## How to run the code?
+# How to run the code?
 
-Execute the code in `\main` with
+Execute the code in `\main` with 
+ ```
+.\run  
+```
+
+and specify 11 inputparameters.
+* Number of timesteps
+* Number of Monte Carlo steps
+* Network size
+* Average degree
+* Network type ("fully_connected" , "random", small_world", "ring" or "lattice")
+* Average initial state
+* Average preference
+* Variance of preference
+* Average coupling constant
+* Variance of coupling constant
+* Seed for random number generator 
+
+Or store them in a txt-file ``input`` and execute
+
  ```
 .\run  < input
 ```
-Here < input are the x inputparameters.
-They can be stored in a txt-file ``input``.
 
+# How to compile the code?
 
-## Which packages do I need to install?
+## Install some packages
 
 ### Armadillo
 
@@ -27,3 +45,10 @@ Install Armadillo using
 ``sudo apt-get install libarmadillo-dev``
 
 You're done installing Armadillo!
+
+## Compile
+
+```
+make
+```
+
