@@ -5,18 +5,22 @@ Execute the progrmm in `\main` with
 .\run  
 ```
 
-and specify 11 inputparameters.
-* Number of timesteps
-* Number of Monte Carlo steps
-* Network size
-* Average degree
-* Network type ("fully_connected" , "random", small_world", "ring" or "lattice")
-* Average initial state
-* Average preference
-* Variance of preference
-* Average coupling constant
-* Variance of coupling constant
-* Seed for random number generator 
+and specify 11 inputparameters.  
+1. Number of timesteps  
+2. Number of Monte Carlo steps  
+3. Network size  
+4. Network type ("fully_connected" , "random", small_world", "ring" or "lattice")  
+5. Average degree  
+6. Average initial state  
+7. Mean preference  
+8. Variance of preference
+9. Mean interaction strength
+10. Variance of coupling constant  
+11. Outputfile name  
+12. Seed for random number generator     
+13. Rewiring probability in Watts-Strogatz algorithm (optional)  
+
+
 
 Or store them in a txt-file ``input`` and execute
 
@@ -51,4 +55,3 @@ You're done installing Armadillo!
 ```
 make
 ```
-
