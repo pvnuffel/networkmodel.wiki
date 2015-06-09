@@ -34,7 +34,7 @@ Or store them in a txt-file ``input`` and execute
 
 ### Armadillo
 
-Armadillo is a C++ linear algebra library. The syntax is deliberately similar to Matlab 
+[Armadillo](http://en.wikipedia.org/wiki/Armadillo_%28C%2B%2B_library%29) is a C++ linear algebra library. The syntax is deliberately similar to Matlab 
 
 If not present already, install LAPACK, Boost and BLAS  with 
 
