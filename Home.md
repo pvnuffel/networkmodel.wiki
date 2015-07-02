@@ -12,7 +12,7 @@ and specify 11 inputparameters.
 4. Network type ("fully_connected" , "random", small_world", "ring" or "lattice")  
 5. Average degree  
 6. Average initial state  
-7. Mean preference  
+7. Mean preference   
 8. Variance of preference  
 9. Mean interaction strength  
 10. Variance of coupling constant  
