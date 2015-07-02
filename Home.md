@@ -1,6 +1,6 @@
 # How to run the programm?
 
-Execute the progrmm in `\main` with 
+Execute the programm in `\main` with 
  ```
 .\run  
 ```
@@ -27,6 +27,9 @@ Or store them in a txt-file ``input`` and execute
  ```
 .\run  < input
 ```
+
+# Tools
+...
 
 # How to compile the code?
 
