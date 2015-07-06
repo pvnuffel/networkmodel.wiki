@@ -33,7 +33,10 @@ Or store them in a txt-file ``input`` and execute
 
 # How to compile the code?
 
-## Install some packages
+## Install libraries
+
+### PETsC
+
 
 ### Armadillo
 
